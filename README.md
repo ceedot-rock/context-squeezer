@@ -1,3 +1,7 @@
+> **Consolidated into [Slid-Phi-Labs/psi](https://github.com/Slid-Phi-Labs/psi) at `context-squeezer/` on 2026-12-21.** This repo is archived; history preserved in the consolidation.
+
+---
+
 # Context Squeezer
 
 Paste long text — LLM agent context, a prompt, logs — and get a shorter version that keeps the meaning. Built by Slid Phi Labs for the [BharatCode Build League 2026](https://bharatcode.ai/hackathon).
